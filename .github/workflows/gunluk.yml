@@ -1,0 +1,21 @@
+name: Günlük görev
+on:
+  schedule:
+    - cron: "17 6 * * *"   # Türkiye saatiyle 09:17
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  gorev:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TODAY=$(TZ=Europe/Istanbul date +%F)
+          TASK=$(grep "^$TODAY|" gunluk.txt | cut -d'|' -f2 || true)
+          [ -z "$TASK" ] && exit 0
+          gh issue create --title "$TODAY | $TASK" --assignee "$GITHUB_REPOSITORY_OWNER" \
+            --body "1 saat oku, 2 saat kodla, notunu notlar/ klasörüne yaz, commit at ve bu issue'yu kapat."

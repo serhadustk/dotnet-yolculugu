@@ -1,0 +1,144 @@
+Hafta 1 - C# temelleri: .NET SDK kurulumu, ilk konsol uygulaması
+Hafta 1 - C# temelleri: Tipler, değişkenler, nullable
+Hafta 1 - C# temelleri: Koşullar ve döngüler
+Hafta 1 - C# temelleri: Metotlar, parametreler
+Hafta 1 - C# temelleri: Diziler, List, Dictionary
+Hafta 1 - C# temelleri: Haftalık mini proje ve tekrar
+Hafta 2 - C# ve OOP: class, record, struct
+Hafta 2 - C# ve OOP: Kalıtım ve polymorphism
+Hafta 2 - C# ve OOP: interface ve abstract
+Hafta 2 - C# ve OOP: Encapsulation, property
+Hafta 2 - C# ve OOP: Exception yönetimi
+Hafta 2 - C# ve OOP: Haftalık mini proje ve tekrar
+Hafta 3 - Modern C#: Generics
+Hafta 3 - Modern C#: Delegate ve event
+Hafta 3 - Modern C#: Lambda ve LINQ temelleri
+Hafta 3 - Modern C#: LINQ group, join
+Hafta 3 - Modern C#: Pattern matching
+Hafta 3 - Modern C#: Haftalık mini proje ve tekrar
+Hafta 4 - Asenkron C#: Task ve async/await
+Hafta 4 - Asenkron C#: CancellationToken
+Hafta 4 - Asenkron C#: IDisposable ve using
+Hafta 4 - Asenkron C#: Dosya ve JSON işlemleri
+Hafta 4 - Asenkron C#: HttpClient
+Hafta 4 - Asenkron C#: Haftalık mini proje ve tekrar
+Hafta 5 - SQL: SELECT, filtre, sıralama
+Hafta 5 - SQL: JOIN türleri
+Hafta 5 - SQL: GROUP BY, alt sorgu
+Hafta 5 - SQL: İlişkiler ve normalizasyon
+Hafta 5 - SQL: Index ve execution plan
+Hafta 5 - SQL: Haftalık mini proje ve tekrar
+Hafta 6 - ASP.NET Core: HTTP ve REST
+Hafta 6 - ASP.NET Core: Minimal API
+Hafta 6 - ASP.NET Core: Controller ve routing
+Hafta 6 - ASP.NET Core: Dependency Injection
+Hafta 6 - ASP.NET Core: Middleware ve pipeline
+Hafta 6 - ASP.NET Core: Haftalık mini proje ve tekrar
+Hafta 7 - API kalitesi: DTO ve model binding
+Hafta 7 - API kalitesi: Validation
+Hafta 7 - API kalitesi: Global hata yönetimi
+Hafta 7 - API kalitesi: Konfigürasyon ve options
+Hafta 7 - API kalitesi: OpenAPI dokümantasyonu
+Hafta 7 - API kalitesi: Haftalık mini proje ve tekrar
+Hafta 8 - EF Core 1: DbContext ve entity
+Hafta 8 - EF Core 1: Migration
+Hafta 8 - EF Core 1: CRUD
+Hafta 8 - EF Core 1: İlişkiler
+Hafta 8 - EF Core 1: LINQ sorguları
+Hafta 8 - EF Core 1: Haftalık mini proje ve tekrar
+Hafta 9 - EF Core 2: Tracking ve AsNoTracking
+Hafta 9 - EF Core 2: N+1 problemi
+Hafta 9 - EF Core 2: Transaction
+Hafta 9 - EF Core 2: Concurrency
+Hafta 9 - EF Core 2: Sayfalama ve filtreleme
+Hafta 9 - EF Core 2: Haftalık mini proje ve tekrar
+Hafta 10 - Güvenlik: Authentication ve authorization
+Hafta 10 - Güvenlik: JWT
+Hafta 10 - Güvenlik: Refresh token
+Hafta 10 - Güvenlik: Rol ve policy
+Hafta 10 - Güvenlik: OWASP temel açıklar
+Hafta 10 - Güvenlik: Haftalık mini proje ve tekrar
+Hafta 11 - Proje 1: Görev API: Gereksinim ve veri modeli
+Hafta 11 - Proje 1: Görev API: CRUD uçları
+Hafta 11 - Proje 1: Görev API: Auth ekleme
+Hafta 11 - Proje 1: Görev API: Validation ve hata
+Hafta 11 - Proje 1: Görev API: README ve yayın hazırlığı
+Hafta 11 - Proje 1: Görev API: Haftalık mini proje ve tekrar
+Hafta 12 - Test 1: xUnit
+Hafta 12 - Test 1: Arrange Act Assert
+Hafta 12 - Test 1: Mocking
+Hafta 12 - Test 1: WebApplicationFactory
+Hafta 12 - Test 1: Testcontainers
+Hafta 12 - Test 1: Haftalık mini proje ve tekrar
+Hafta 13 - Mimari: SOLID
+Hafta 13 - Mimari: Katmanlı mimari
+Hafta 13 - Mimari: Clean Architecture
+Hafta 13 - Mimari: Repository artıları eksileri
+Hafta 13 - Mimari: CQRS temeli
+Hafta 13 - Mimari: Haftalık mini proje ve tekrar
+Hafta 14 - Loglama ve izleme: ILogger
+Hafta 14 - Loglama ve izleme: Serilog
+Hafta 14 - Loglama ve izleme: Health check
+Hafta 14 - Loglama ve izleme: OpenTelemetry
+Hafta 14 - Loglama ve izleme: Üretimde hata ayıklama
+Hafta 14 - Loglama ve izleme: Haftalık mini proje ve tekrar
+Hafta 15 - Performans: Memory cache
+Hafta 15 - Performans: Redis
+Hafta 15 - Performans: Profiling
+Hafta 15 - Performans: Rate limiting
+Hafta 15 - Performans: Async hataları
+Hafta 15 - Performans: Haftalık mini proje ve tekrar
+Hafta 16 - Arka plan işleri: BackgroundService
+Hafta 16 - Arka plan işleri: Hangfire veya Quartz
+Hafta 16 - Arka plan işleri: RabbitMQ temeli
+Hafta 16 - Arka plan işleri: Idempotency
+Hafta 16 - Arka plan işleri: Retry ve resilience
+Hafta 16 - Arka plan işleri: Haftalık mini proje ve tekrar
+Hafta 17 - Docker: Image ve container
+Hafta 17 - Docker: Dockerfile
+Hafta 17 - Docker: docker compose
+Hafta 17 - Docker: API ve DB compose
+Hafta 17 - Docker: Ortam değişkenleri ve sırlar
+Hafta 17 - Docker: Haftalık mini proje ve tekrar
+Hafta 18 - CI/CD ve bulut: GitHub Actions build
+Hafta 18 - CI/CD ve bulut: Test adımı
+Hafta 18 - CI/CD ve bulut: Image yayınlama
+Hafta 18 - CI/CD ve bulut: Deploy
+Hafta 18 - CI/CD ve bulut: Loglar ve geri alma
+Hafta 18 - CI/CD ve bulut: Haftalık mini proje ve tekrar
+Hafta 19 - Proje 2: E-ticaret API: Domain ve veri modeli
+Hafta 19 - Proje 2: E-ticaret API: Ürün ve sepet
+Hafta 19 - Proje 2: E-ticaret API: Sipariş ve transaction
+Hafta 19 - Proje 2: E-ticaret API: Cache ve kuyruk
+Hafta 19 - Proje 2: E-ticaret API: Testler
+Hafta 19 - Proje 2: E-ticaret API: Haftalık mini proje ve tekrar
+Hafta 20 - Proje 2 devam: Ödeme simülasyonu
+Hafta 20 - Proje 2 devam: Yetkilendirme
+Hafta 20 - Proje 2 devam: Docker ve CI
+Hafta 20 - Proje 2 devam: Deploy
+Hafta 20 - Proje 2 devam: Dokümantasyon
+Hafta 20 - Proje 2 devam: Haftalık mini proje ve tekrar
+Hafta 21 - Sistem tasarımı: Ölçekleme
+Hafta 21 - Sistem tasarımı: Veritabanı ölçekleme
+Hafta 21 - Sistem tasarımı: Monolit ve mikroservis
+Hafta 21 - Sistem tasarımı: Mesajlaşma desenleri
+Hafta 21 - Sistem tasarımı: API versiyonlama
+Hafta 21 - Sistem tasarımı: Haftalık mini proje ve tekrar
+Hafta 22 - Algoritma: Big O
+Hafta 22 - Algoritma: Hash map soruları
+Hafta 22 - Algoritma: String ve dizi
+Hafta 22 - Algoritma: Stack ve queue
+Hafta 22 - Algoritma: Sıralama ve arama
+Hafta 22 - Algoritma: Haftalık mini proje ve tekrar
+Hafta 23 - Mülakat: C# soruları
+Hafta 23 - Mülakat: .NET soruları
+Hafta 23 - Mülakat: SQL soruları
+Hafta 23 - Mülakat: Sistem tasarımı denemesi
+Hafta 23 - Mülakat: Proje anlatımı
+Hafta 23 - Mülakat: Haftalık mini proje ve tekrar
+Hafta 24 - İş başvurusu: CV güncelleme
+Hafta 24 - İş başvurusu: GitHub profili
+Hafta 24 - İş başvurusu: Deneme mülakatı
+Hafta 24 - İş başvurusu: Eksik konular
+Hafta 24 - İş başvurusu: Başvuru ve takip
+Hafta 24 - İş başvurusu: Haftalık mini proje ve tekrar

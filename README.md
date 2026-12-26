@@ -6,3 +6,6 @@ React Native geliştiriciliğinden C#/.NET backend'e. Plan: PLAN.md
 - notlar/ : günlük notlar
 
 Commit örneği: `gun-01: ilk konsol uygulaması`
+
+## Kurulum (macOS)
+.NET 10 SDK, VS Code + C# Dev Kit veya Rider, Docker Desktop, PostgreSQL (Docker ile).
